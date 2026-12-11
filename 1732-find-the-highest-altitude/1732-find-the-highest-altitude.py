@@ -4,11 +4,6 @@ class Solution:
         highest = 0
         for i in gain:
             altitude += i
-            highest = max(altitude, highest)
+            highest = max(highest,altitude)
         return highest
-
-
-
-
-        
         
