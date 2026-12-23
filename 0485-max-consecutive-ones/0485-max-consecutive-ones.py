@@ -3,16 +3,13 @@ class Solution:
         count = 0
         maximum = 0
         for i in nums:
+            count += 1
             if i == 1:
-                count += 1
                 maximum = max(maximum,count)
             else:
                 count = 0
         return maximum
-               
         
-        
- 
               
             
         
