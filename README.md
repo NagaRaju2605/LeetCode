@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/NagaRaju2605/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1929-concatenation-of-array](https://github.com/NagaRaju2605/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/NagaRaju2605/LeetCode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [3033-modify-the-matrix](https://github.com/NagaRaju2605/LeetCode/tree/master/3033-modify-the-matrix) |
 | [3483-unique-3-digit-even-numbers](https://github.com/NagaRaju2605/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/NagaRaju2605/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/NagaRaju2605/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/NagaRaju2605/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/NagaRaju2605/LeetCode/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1672-richest-customer-wealth](https://github.com/NagaRaju2605/LeetCode/tree/master/1672-richest-customer-wealth) |
+| [3033-modify-the-matrix](https://github.com/NagaRaju2605/LeetCode/tree/master/3033-modify-the-matrix) |
 ## Sliding Window
 |  |
 | ------- |
