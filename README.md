@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2520-count-the-digits-that-divide-a-number](https://github.com/NagaRaju2605/LeetCode/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2544-alternating-digit-sum](https://github.com/NagaRaju2605/LeetCode/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/NagaRaju2605/LeetCode/tree/master/2652-sum-multiples) |
+| [3894-traffic-signal-color](https://github.com/NagaRaju2605/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3248-snake-in-matrix](https://github.com/NagaRaju2605/LeetCode/tree/master/3248-snake-in-matrix) |
 | [3498-reverse-degree-of-a-string](https://github.com/NagaRaju2605/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NagaRaju2605/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/NagaRaju2605/LeetCode/tree/master/3894-traffic-signal-color) |
 | [4006-count-valid-prefixes](https://github.com/NagaRaju2605/LeetCode/tree/master/4006-count-valid-prefixes) |
 ## Simulation
 |  |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/NagaRaju2605/LeetCode/tree/master/1929-concatenation-of-array) |
 | [3248-snake-in-matrix](https://github.com/NagaRaju2605/LeetCode/tree/master/3248-snake-in-matrix) |
 | [3498-reverse-degree-of-a-string](https://github.com/NagaRaju2605/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/NagaRaju2605/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
