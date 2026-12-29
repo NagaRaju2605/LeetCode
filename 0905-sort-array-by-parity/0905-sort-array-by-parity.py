@@ -6,7 +6,7 @@ class Solution:
             if nums[left] % 2 == 0:
                 left += 1
             else:
-                nums[left],nums[right] = nums[right], nums[left]
+                nums[left],nums[right] = nums[right],nums[left]
                 right -= 1
         return nums
-        
+            
