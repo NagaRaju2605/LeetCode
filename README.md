@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/NagaRaju2605/LeetCode/tree/master/0645-set-mismatch) |
 | [0724-find-pivot-index](https://github.com/NagaRaju2605/LeetCode/tree/master/0724-find-pivot-index) |
 | [0766-toeplitz-matrix](https://github.com/NagaRaju2605/LeetCode/tree/master/0766-toeplitz-matrix) |
+| [0769-max-chunks-to-make-sorted](https://github.com/NagaRaju2605/LeetCode/tree/master/0769-max-chunks-to-make-sorted) |
 | [0819-most-common-word](https://github.com/NagaRaju2605/LeetCode/tree/master/0819-most-common-word) |
 | [0832-flipping-an-image](https://github.com/NagaRaju2605/LeetCode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/NagaRaju2605/LeetCode/tree/master/0867-transpose-matrix) |
@@ -302,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/NagaRaju2605/LeetCode/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/NagaRaju2605/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/NagaRaju2605/LeetCode/tree/master/0645-set-mismatch) |
+| [0769-max-chunks-to-make-sorted](https://github.com/NagaRaju2605/LeetCode/tree/master/0769-max-chunks-to-make-sorted) |
 | [0905-sort-array-by-parity](https://github.com/NagaRaju2605/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/NagaRaju2605/LeetCode/tree/master/0922-sort-array-by-parity-ii) |
 | [1329-sort-the-matrix-diagonally](https://github.com/NagaRaju2605/LeetCode/tree/master/1329-sort-the-matrix-diagonally) |
@@ -396,10 +398,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/NagaRaju2605/LeetCode/tree/master/0561-array-partition) |
 | [0680-valid-palindrome-ii](https://github.com/NagaRaju2605/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0738-monotone-increasing-digits](https://github.com/NagaRaju2605/LeetCode/tree/master/0738-monotone-increasing-digits) |
+| [0769-max-chunks-to-make-sorted](https://github.com/NagaRaju2605/LeetCode/tree/master/0769-max-chunks-to-make-sorted) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/NagaRaju2605/LeetCode/tree/master/0020-valid-parentheses) |
+| [0769-max-chunks-to-make-sorted](https://github.com/NagaRaju2605/LeetCode/tree/master/0769-max-chunks-to-make-sorted) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/NagaRaju2605/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
@@ -458,4 +462,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/NagaRaju2605/LeetCode/tree/master/1791-find-center-of-star-graph) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0769-max-chunks-to-make-sorted](https://github.com/NagaRaju2605/LeetCode/tree/master/0769-max-chunks-to-make-sorted) |
 <!---LeetCode Topics End-->
